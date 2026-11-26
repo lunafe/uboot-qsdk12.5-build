@@ -91,4 +91,11 @@ config TARGET_IPQ5018_JDCLOUD_AX3000
 	default n
     help
 	  Enable support for JDCloud AX3000 board
+
+
+config TARGET_IPQ5018_KINGSUN_QX_R200
+    bool "Kingsun QX-R200 board support"
+	default n
+    help
+	  Enable support for Kingsun QX-R200 board
 endif
